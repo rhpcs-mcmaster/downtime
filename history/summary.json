@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-05": 317,
+      "2026-12-06": 295,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -379,8 +380,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -389,14 +389,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/emuseum.mcmaster.ca.ico",
     "slug": "e-museum",
     "status": "up",
-    "uptime": "98.07%",
+    "uptime": "98.08%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "96.42%",
     "uptimeMonth": "98.57%",
     "uptimeYear": "99.07%",
-    "time": 791,
-    "timeDay": 737,
-    "timeWeek": 642,
+    "time": 792,
+    "timeDay": 393,
+    "timeWeek": 586,
     "timeMonth": 613,
     "timeYear": 854,
     "dailyMinutesDown": {
@@ -430,11 +430,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.86%",
-    "time": 548,
-    "timeDay": 347,
-    "timeWeek": 408,
-    "timeMonth": 364,
-    "timeYear": 551,
+    "time": 547,
+    "timeDay": 253,
+    "timeWeek": 373,
+    "timeMonth": 365,
+    "timeYear": 550,
     "dailyMinutesDown": {
       "2026-03-27": 241,
       "2026-08-08": 30,
@@ -457,9 +457,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 151,
-    "timeDay": 189,
-    "timeWeek": 176,
-    "timeMonth": 161,
+    "timeDay": 107,
+    "timeWeek": 158,
+    "timeMonth": 162,
     "timeYear": 156,
     "dailyMinutesDown": {
       "2026-03-27": 185,
@@ -478,9 +478,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 149,
-    "timeDay": 147,
-    "timeWeek": 156,
-    "timeMonth": 150,
+    "timeDay": 129,
+    "timeWeek": 141,
+    "timeMonth": 152,
     "timeYear": 157,
     "dailyMinutesDown": {
       "2026-03-27": 175,
@@ -499,9 +499,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 153,
-    "timeDay": 138,
-    "timeWeek": 172,
-    "timeMonth": 148,
+    "timeDay": 78,
+    "timeWeek": 150,
+    "timeMonth": 147,
     "timeYear": 156,
     "dailyMinutesDown": {
       "2026-03-27": 176
@@ -519,9 +519,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 37,
-    "timeDay": 39,
-    "timeWeek": 51,
-    "timeMonth": 42,
+    "timeDay": 25,
+    "timeWeek": 44,
+    "timeMonth": 43,
     "timeYear": 39,
     "dailyMinutesDown": {
       "2026-03-27": 59
