@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 190,
+      "2026-12-19": 768,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -388,16 +388,16 @@
     "url": "https://emuseum.mcmaster.ca/",
     "icon": "https://icons.duckduckgo.com/ip3/emuseum.mcmaster.ca.ico",
     "slug": "e-museum",
-    "status": "up",
-    "uptime": "98.09%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "98.10%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.18%",
     "uptimeYear": "99.35%",
-    "time": 793,
+    "time": 784,
     "timeDay": 280,
-    "timeWeek": 547,
-    "timeMonth": 581,
+    "timeWeek": 522,
+    "timeMonth": 572,
     "timeYear": 855,
     "dailyMinutesDown": {
       "2026-03-03": 107,
@@ -414,7 +414,8 @@
       "2026-10-08": 136,
       "2026-11-07": 264,
       "2026-11-30": 56,
-      "2026-11-29": 305
+      "2026-11-29": 305,
+      "2026-12-19": 0
     }
   },
   {
@@ -430,8 +431,8 @@
     "uptimeYear": "98.86%",
     "time": 542,
     "timeDay": 200,
-    "timeWeek": 334,
-    "timeMonth": 356,
+    "timeWeek": 337,
+    "timeMonth": 352,
     "timeYear": 541,
     "dailyMinutesDown": {
       "2026-03-27": 241,
@@ -456,8 +457,8 @@
     "uptimeYear": "99.96%",
     "time": 152,
     "timeDay": 81,
-    "timeWeek": 165,
-    "timeMonth": 164,
+    "timeWeek": 162,
+    "timeMonth": 161,
     "timeYear": 157,
     "dailyMinutesDown": {
       "2026-03-27": 185,
@@ -477,8 +478,8 @@
     "uptimeYear": "99.96%",
     "time": 150,
     "timeDay": 49,
-    "timeWeek": 126,
-    "timeMonth": 144,
+    "timeWeek": 127,
+    "timeMonth": 143,
     "timeYear": 157,
     "dailyMinutesDown": {
       "2026-03-27": 175,
@@ -498,8 +499,8 @@
     "uptimeYear": "99.97%",
     "time": 152,
     "timeDay": 66,
-    "timeWeek": 130,
-    "timeMonth": 146,
+    "timeWeek": 131,
+    "timeMonth": 142,
     "timeYear": 154,
     "dailyMinutesDown": {
       "2026-03-27": 176
@@ -519,7 +520,7 @@
     "time": 37,
     "timeDay": 21,
     "timeWeek": 35,
-    "timeMonth": 40,
+    "timeMonth": 39,
     "timeYear": 39,
     "dailyMinutesDown": {
       "2026-03-27": 59
