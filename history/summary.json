@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 211,
+      "2026-12-28": 236,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -379,8 +380,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -390,15 +390,15 @@
     "slug": "e-museum",
     "status": "up",
     "uptime": "98.08%",
-    "uptimeDay": "84.40%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "97.77%",
     "uptimeMonth": "97.63%",
     "uptimeYear": "99.22%",
-    "time": 786,
-    "timeDay": 471,
-    "timeWeek": 501,
-    "timeMonth": 578,
-    "timeYear": 856,
+    "time": 785,
+    "timeDay": 278,
+    "timeWeek": 444,
+    "timeMonth": 562,
+    "timeYear": 855,
     "dailyMinutesDown": {
       "2026-03-03": 107,
       "2026-03-05": 130,
@@ -431,10 +431,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.86%",
     "time": 538,
-    "timeDay": 426,
-    "timeWeek": 324,
-    "timeMonth": 350,
-    "timeYear": 536,
+    "timeDay": 183,
+    "timeWeek": 290,
+    "timeMonth": 340,
+    "timeYear": 535,
     "dailyMinutesDown": {
       "2026-03-27": 241,
       "2026-08-08": 30,
@@ -457,10 +457,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 151,
-    "timeDay": 200,
-    "timeWeek": 152,
-    "timeMonth": 164,
-    "timeYear": 158,
+    "timeDay": 61,
+    "timeWeek": 132,
+    "timeMonth": 159,
+    "timeYear": 157,
     "dailyMinutesDown": {
       "2026-03-27": 185,
       "2026-08-08": 23
@@ -478,9 +478,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 150,
-    "timeDay": 169,
-    "timeWeek": 132,
-    "timeMonth": 143,
+    "timeDay": 63,
+    "timeWeek": 117,
+    "timeMonth": 138,
     "timeYear": 157,
     "dailyMinutesDown": {
       "2026-03-27": 175,
@@ -499,9 +499,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 152,
-    "timeDay": 222,
-    "timeWeek": 143,
-    "timeMonth": 147,
+    "timeDay": 65,
+    "timeWeek": 124,
+    "timeMonth": 142,
     "timeYear": 155,
     "dailyMinutesDown": {
       "2026-03-27": 176
@@ -519,9 +519,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 37,
-    "timeDay": 62,
-    "timeWeek": 40,
-    "timeMonth": 41,
+    "timeDay": 20,
+    "timeWeek": 34,
+    "timeMonth": 40,
     "timeYear": 39,
     "dailyMinutesDown": {
       "2026-03-27": 59
