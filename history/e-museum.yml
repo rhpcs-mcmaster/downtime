@@ -1,7 +1,7 @@
 url: https://emuseum.mcmaster.ca/
-status: up
-code: 200
-responseTime: 727
-lastUpdated: 2027-01-01T03:31:59.424Z
+status: down
+code: 503
+responseTime: 59764
+lastUpdated: 2027-01-02T03:09:39.781Z
 startTime: 2022-02-24T20:51:18.000Z
 generator: Upptime <https://github.com/upptime/upptime>
